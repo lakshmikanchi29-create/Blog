@@ -1,0 +1,35 @@
+.one{
+    line-height: 100px;
+}
+.two{
+    border:8px  solid blue;
+    width: 200px;
+    border-radius: 30px;
+    border-top: 2px double green;
+    border-left: none;
+    /* padding: 30px; */
+    padding: 20px 50px;
+    padding-left: 70px;
+    /* margin: 40px;
+    margin: 40px; */
+    /* margin: 30% 90%; */
+    /* margin-left: -2%;
+    margin-top: 100%; */
+}
+.but:hover{
+    background-color: palevioletred;
+}
+.but:active{
+    background-color: blueviolet;
+
+}
+a:visited{
+    color: green;
+}
+/* class,id,tag::psuedo elements */
+/* section,::before,after,firstline letter */
+.content::selection{
+    background-color: black;
+    color: gold;
+
+}

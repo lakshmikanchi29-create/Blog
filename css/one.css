@@ -1,0 +1,14 @@
+#box{
+    border:8px groove  red;
+    width:20%;
+    border-radius: 30px;
+    border-top: 2px double green;
+    border-left: none ;
+    padding:3opx;
+    padding:20px 50px;
+    padding-right: 70px;
+    margin:40px;
+    margin:30% 90%;
+    margin-left: -2%;
+    margin-top: 100%;
+}

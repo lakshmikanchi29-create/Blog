@@ -1,0 +1,26 @@
+.child{
+    width:100vw;
+    height:100vh;
+   /* background-image:url(https://beetqueen.wordpress.com/wp-content/uploads/2018/06/all-the-dolls.jpg?w=584) ;*/
+    background-repeat: no-repeat;
+    background-size: cover;
+/*position: calc(-200px) ;*/
+color:black;
+text-align:center;
+font-size:60px;
+/*overline line-through*/
+text-decoration:underline red 10px dashed;
+text-transform: capitalize;
+text-shadow: -20px -30px 10px #040404;
+}
+.child h1{
+    font-weight: 100;
+    font-family:Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+.child p{
+    font-weight: bold;
+    font-family: cursive;
+}
+
+
